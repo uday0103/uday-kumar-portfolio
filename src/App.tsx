@@ -27,13 +27,15 @@ const App = () => {
           <Navbar />
           <Hero />
         </div>
-        <About />
-        <Tech />
-        <Experience />
-        <Works />
-        <div className="relative z-0">
-          <Contact />
+        <div className="relative isolate">
           <StarsCanvas />
+          <div className="relative z-10">
+            <About />
+            <Tech />
+            <Experience />
+            <Works />
+            <Contact />
+          </div>
         </div>
       </div>
     </BrowserRouter>
