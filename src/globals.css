@@ -202,3 +202,38 @@
       -2.6em 0em 0 0em rgba(255, 255, 255, 0.7), -1.8em -1.8em 0 0em #ffffff;
   }
 }
+
+
+/* Subtle cyber-terminal cursor treatment */
+:root {
+  --cursor-cyber: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='32' height='32' viewBox='0 0 32 32'%3E%3Cpath d='M16 2v8m0 12v8M2 16h8m12 0h8' stroke='%2300f5a0' stroke-width='1.6'/%3E%3Ccircle cx='16' cy='16' r='5.5' fill='%230b1020' stroke='%2300f5a0' stroke-width='1.8'/%3E%3Ccircle cx='16' cy='16' r='1.5' fill='%2300f5a0'/%3E%3C/svg%3E") 16 16, crosshair;
+  --cursor-cyber-pointer: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='32' height='32' viewBox='0 0 32 32'%3E%3Cpath d='M8 15V6a2 2 0 0 1 4 0v7-3a2 2 0 0 1 4 0v3-2a2 2 0 0 1 4 0v3-1a2 2 0 0 1 4 0v8c0 5-3 8-8 8h-2c-3 0-5-2-7-5l-3-5a2 2 0 0 1 4-2l2 3' fill='%230b1020' stroke='%2300f5a0' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") 8 4, pointer;
+}
+
+html,
+body {
+  cursor: var(--cursor-cyber);
+}
+
+a,
+button,
+[role="button"],
+input[type="submit"],
+input[type="button"],
+select,
+label[for] {
+  cursor: var(--cursor-cyber-pointer);
+}
+
+@media (pointer: coarse) {
+  html,
+  body,
+  a,
+  button,
+  [role="button"],
+  input,
+  select,
+  label[for] {
+    cursor: auto;
+  }
+}
