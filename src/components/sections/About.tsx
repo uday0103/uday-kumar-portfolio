@@ -11,10 +11,9 @@ import { Header } from "../atoms/Header";
 interface IServiceCard {
   index: number;
   title: string;
-  icon: string;
 }
 
-const ServiceCard: React.FC<IServiceCard> = ({ index, title, icon }) => (
+const ServiceCard: React.FC<IServiceCard> = ({ index, title }) => (
   <Tilt
     glareEnable
     tiltEnable
