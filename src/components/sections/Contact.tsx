@@ -71,7 +71,7 @@ const Contact = () => {
     >
       <motion.div
         variants={slideIn("left", "tween", 0.2, 1)}
-        className="bg-black-100 flex-[0.75] rounded-2xl p-8"
+        className="bg-black-100 w-full rounded-2xl p-5 sm:p-6 xl:flex-[0.68] xl:p-7"
       >
         <Header useMotion={false} {...config.contact} />
 
@@ -79,7 +79,7 @@ const Contact = () => {
           // @ts-expect-error
           ref={formRef}
           onSubmit={handleSubmit}
-          className="mt-12 flex flex-col gap-8"
+          className="mt-8 flex flex-col gap-5 sm:gap-6"
         >
           {Object.keys(config.contact.form).map((input) => {
             const { span, placeholder } =
@@ -87,23 +87,23 @@ const Contact = () => {
             const Component = input === "message" ? "textarea" : "input";
 
             return (
-              <label key={input} className="flex flex-col">
-                <span className="mb-4 font-medium text-white">{span}</span>
+              <label key={input} className="flex min-w-0 flex-col">
+                <span className="mb-2.5 text-sm font-medium text-white sm:text-base">{span}</span>
                 <Component
                   type={input === "email" ? "email" : "text"}
                   name={input}
                   value={form[`${input}`]}
                   onChange={handleChange}
                   placeholder={placeholder}
-                  className="bg-tertiary placeholder:text-secondary rounded-lg border-none px-6 py-4 font-medium text-white outline-none"
-                  {...(input === "message" && { rows: 7 })}
+                  className="bg-tertiary placeholder:text-secondary w-full rounded-lg border border-white/5 px-4 py-3 text-sm font-medium text-white outline-none transition-colors focus:border-[#915eff]/60 sm:px-5 sm:py-3.5 sm:text-base"
+                  {...(input === "message" && { rows: 5 })}
                 />
               </label>
             );
           })}
           <button
             type="submit"
-            className="bg-tertiary shadow-primary w-fit rounded-xl px-8 py-3 font-bold text-white shadow-md outline-none"
+            className="bg-tertiary shadow-primary mt-1 w-fit rounded-xl px-7 py-2.5 text-sm font-bold text-white shadow-md outline-none transition-colors hover:bg-[#915eff]/20 sm:text-base"
           >
             {loading ? "Sending..." : "Send"}
           </button>
