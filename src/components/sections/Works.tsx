@@ -55,7 +55,7 @@ const Works = () => (
     >
       {config.sections.works.content}
     </motion.p>
-    <div id="projects" className="mt-16 flex w-full flex-wrap gap-7">
+    <div className="mt-16 flex w-full flex-wrap gap-7">
       {projects.map((project, index) => (
         <ProjectCard key={project.name} index={index} {...project} />
       ))}
