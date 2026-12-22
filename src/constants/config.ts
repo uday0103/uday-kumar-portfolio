@@ -16,18 +16,9 @@ type TConfig = {
   };
   contact: {
     form: {
-      name: {
-        span: string;
-        placeholder: string;
-      };
-      email: {
-        span: string;
-        placeholder: string;
-      };
-      message: {
-        span: string;
-        placeholder: string;
-      };
+      name: { span: string; placeholder: string };
+      email: { span: string; placeholder: string };
+      message: { span: string; placeholder: string };
     };
   } & TSection;
   sections: {
@@ -35,60 +26,57 @@ type TConfig = {
     experience: TSection;
     feedbacks: TSection;
     works: Required<TSection>;
+    skills: TSection;
   };
 };
 
 export const config: TConfig = {
   html: {
-    title: "John Doe — 3D Portfolio",
-    fullName: "John Doe",
-    email: "johndoe@mail.com",
+    title: "Uday Kumar | Cybersecurity Analyst Portfolio",
+    fullName: "Uday Kumar Botlagunta",
+    email: "23kq5a0501cse@gmail.com",
   },
   hero: {
-    name: "John Doe",
-    p: ["I develop 3D visuals, user", "interfaces and web applications"],
+    name: "Uday Kumar",
+    p: [
+      "Cybersecurity Analyst | SOC Operations",
+      "Network Security | Threat Investigation",
+    ],
   },
   contact: {
-    p: "Get in touch",
+    p: "Let's connect",
     h2: "Contact.",
     form: {
-      name: {
-        span: "Your Name",
-        placeholder: "What's your name?",
-      },
+      name: { span: "Your Name", placeholder: "What's your name?" },
       email: { span: "Your Email", placeholder: "What's your email?" },
       message: {
         span: "Your Message",
-        placeholder: "What do you want to say?",
+        placeholder: "How can we work together?",
       },
     },
   },
   sections: {
     about: {
       p: "Introduction",
-      h2: "Overview.",
-      content: `I'm a skilled software developer with experience in TypeScript and
-      JavaScript, and expertise in frameworks like React, Node.js, and
-      Three.js. I'm a quick learner and collaborate closely with clients to
-      create efficient, scalable, and user-friendly solutions that solve
-      real-world problems. Let's work together to bring your ideas to life!`,
+      h2: "About Me.",
+      content: `I'm a 2026 Computer Science and Engineering graduate focused on cybersecurity and security operations. I have hands-on lab experience in SIEM monitoring, alert triage, log analysis, network traffic investigation, and incident investigation. I have worked with Microsoft Sentinel, Microsoft Defender XDR, Splunk, Nmap, and Wireshark, and I enjoy building practical security tools that help analysts investigate network activity and potential threats.`,
     },
     experience: {
-      p: "What I have done so far",
-      h2: "Work Experience.",
+      p: "Practical learning and industry experience",
+      h2: "Experience.",
     },
     feedbacks: {
-      p: "What others say",
-      h2: "Testimonials.",
+      p: "Credentials",
+      h2: "Certifications.",
     },
     works: {
-      p: "My work",
-      h2: "Projects.",
-      content: `Following projects showcases my skills and experience through
-    real-world examples of my work. Each project is briefly described with
-    links to code repositories and live demos in it. It reflects my
-    ability to solve complex problems, work with different technologies,
-    and manage projects effectively.`,
+      p: "Selected work",
+      h2: "Cybersecurity Projects.",
+      content: `A selection of projects that demonstrate my interest in security engineering, network forensics, secure application design, and practical problem-solving. Explore the source repositories and the NetForensix live application for implementation details.`,
+    },
+    skills: {
+      p: "Technical capabilities",
+      h2: "Skills & Tools.",
     },
   },
 };
