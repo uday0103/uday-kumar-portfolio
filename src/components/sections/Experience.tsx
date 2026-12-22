@@ -20,7 +20,7 @@ const ExperienceCard: React.FC<TExperience> = (experience) => (
     iconStyle={{ background: experience.iconBg }}
     icon={
       <div className="flex h-full w-full items-center justify-center text-xs font-bold tracking-wide text-white">
-        {experience.companyName === "CodeTantra" ? "CT" : "THM"}
+        {experience.companyName === "CodeTantra" ? "CT" : "SOC"}
       </div>
     }
   >
@@ -43,7 +43,7 @@ const ExperienceCard: React.FC<TExperience> = (experience) => (
 const Experience = () => (
   <>
     <Header useMotion={true} {...config.sections.experience} />
-    <div className="mt-20 flex flex-col">
+    <div className="mt-16 flex flex-col">
       <VerticalTimeline>
         {experiences.map((experience, index) => (
           <ExperienceCard key={index} {...experience} />
