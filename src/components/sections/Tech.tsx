@@ -24,13 +24,13 @@ const skillGroups = [
 const Tech = () => (
   <>
     <Header useMotion={true} {...config.sections.skills} />
-    <div className="mt-12 grid grid-cols-1 gap-6 md:grid-cols-2">
+    <div className="mt-10 grid w-full grid-cols-1 items-stretch gap-4 sm:mt-12 sm:grid-cols-2 sm:gap-5 lg:gap-6">
       {skillGroups.map((group) => (
-        <div key={group.title} className="group bg-tertiary rounded-2xl border border-white/5 p-6 shadow-card transition-all duration-300 ease-out hover:-translate-y-2 hover:border-[#915eff]/60 hover:shadow-[0_12px_40px_rgba(145,94,255,0.18)]">
-          <h3 className="mb-5 text-xl font-bold text-white transition-colors duration-300 group-hover:text-[#c4b5fd]">{group.title}</h3>
-          <div className="flex flex-wrap gap-3">
+        <div key={group.title} className="group flex h-full min-w-0 flex-col rounded-2xl border border-white/5 bg-tertiary p-5 shadow-card transition-all duration-300 ease-out hover:-translate-y-1 hover:border-[#915eff]/60 hover:shadow-[0_12px_40px_rgba(145,94,255,0.18)] sm:p-6">
+          <h3 className="mb-4 break-words text-lg font-bold leading-snug text-white transition-colors duration-300 group-hover:text-[#c4b5fd] sm:mb-5 sm:text-xl">{group.title}</h3>
+          <div className="flex flex-wrap content-start gap-2 sm:gap-3">
             {group.skills.map((skill) => (
-              <span key={skill} className="cursor-default rounded-full border border-[#915eff]/40 bg-[#915eff]/10 px-3 py-2 text-sm text-[#dfd9ff] transition-all duration-200 hover:-translate-y-1 hover:border-[#c4b5fd] hover:bg-[#915eff]/25 hover:text-white hover:shadow-[0_6px_20px_rgba(145,94,255,0.22)]">
+              <span key={skill} className="max-w-full cursor-default break-words rounded-full border border-[#915eff]/40 bg-[#915eff]/10 px-3 py-2 text-xs leading-snug text-[#dfd9ff] transition-all duration-200 hover:-translate-y-0.5 hover:border-[#c4b5fd] hover:bg-[#915eff]/25 hover:text-white hover:shadow-[0_6px_20px_rgba(145,94,255,0.22)] sm:text-sm">
                 {skill}
               </span>
             ))}
