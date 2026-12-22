@@ -20,7 +20,7 @@ const ExperienceCard: React.FC<TExperience> = (experience) => (
     iconStyle={{ background: experience.iconBg }}
     icon={
       <div className="flex h-full w-full items-center justify-center text-xs font-bold tracking-wide text-white">
-        {experience.companyName === "CodeTantra" ? "CT" : "SOC"}
+        {experience.companyName === "CodeTantra" ? "CT" : "LAB"}
       </div>
     }
   >
