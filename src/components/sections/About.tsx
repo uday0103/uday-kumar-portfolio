@@ -28,11 +28,9 @@ const ServiceCard: React.FC<IServiceCard> = ({ index, title, icon }) => (
         className="green-pink-gradient shadow-card w-full rounded-[20px] p-[1px]"
       >
         <div className="bg-tertiary flex min-h-[280px] flex-col items-center justify-evenly rounded-[20px] px-12 py-5">
-          <img
-            src={icon}
-            alt="web-development"
-            className="h-16 w-16 object-contain"
-          />
+          <div className="flex h-16 w-16 items-center justify-center rounded-xl border border-[#915eff]/40 bg-[#915eff]/10 text-sm font-bold tracking-wider text-[#dfd9ff]">
+            {title === "Security Operations" ? "SOC" : title === "Network Traffic Analysis" ? "NET" : title === "Threat Investigation" ? "IR" : "SEC"}
+          </div>
 
           <h3 className="text-center text-[20px] font-bold text-white">
             {title}
