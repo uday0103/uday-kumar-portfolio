@@ -85,7 +85,7 @@ const projects: TProject[] = [
       { name: "FastAPI", color: "pink-text-gradient" },
       { name: "Supabase", color: "blue-text-gradient" },
     ],
-    image: backend,
+    image: "/images/netforensix.svg",
     sourceCodeLink: "https://github.com/uday0103/NetForensix",
   },
   {
@@ -97,7 +97,7 @@ const projects: TProject[] = [
       { name: "IDS", color: "green-text-gradient" },
       { name: "Data Security", color: "pink-text-gradient" },
     ],
-    image: web,
+    image: "/images/privacy-security.svg",
     sourceCodeLink:
       "https://github.com/uday0103/Privacy-Protection-and-Intrusion-Avoidance",
   },
@@ -110,7 +110,7 @@ const projects: TProject[] = [
       { name: "Spring Boot", color: "green-text-gradient" },
       { name: "MySQL", color: "pink-text-gradient" },
     ],
-    image: mobile,
+    image: "/images/tourly.svg",
     sourceCodeLink: "https://github.com/uday0103/Tourly-Java-Full-Stack",
   },
 ];
