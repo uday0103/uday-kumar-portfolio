@@ -70,6 +70,17 @@ const experiences: TExperience[] = [
       "Recorded investigation findings and practised documenting relevant evidence for escalation.",
     ],
   },
+  {
+    title: "Security Operations Home Labs (SC-200)",
+    companyName: "Microsoft SC-200 · Self-directed practice",
+    icon: git,
+    iconBg: "#2563EB",
+    date: "Hands-on home lab experience",
+    points: [
+      "Completed self-directed home-lab exercises aligned with the Microsoft SC-200 Security Operations Analyst curriculum.",
+      "Practised security operations concepts in a home-lab environment as part of preparation for the SC-200 certification.",
+    ],
+  },
 ];
 
 const testimonials: TTestimonial[] = [];
