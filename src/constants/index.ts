@@ -12,262 +12,106 @@ import {
   backend,
   creator,
   web,
-  javascript,
-  typescript,
-  html,
-  css,
-  reactjs,
-  redux,
-  tailwind,
-  nodejs,
-  mongodb,
   git,
-  figma,
-  docker,
-  meta,
-  starbucks,
-  tesla,
-  shopify,
-  carrent,
-  jobit,
-  tripguide,
-  threejs,
 } from "../assets";
 
 export const navLinks: TNavLink[] = [
-  {
-    id: "about",
-    title: "About",
-  },
-  {
-    id: "work",
-    title: "Work",
-  },
-  {
-    id: "contact",
-    title: "Contact",
-  },
+  { id: "about", title: "About" },
+  { id: "tech", title: "Skills" },
+  { id: "work", title: "Experience" },
+  { id: "projects", title: "Projects" },
+  { id: "contact", title: "Contact" },
 ];
 
 const services: TService[] = [
-  {
-    title: "Web Developer",
-    icon: web,
-  },
-  {
-    title: "React Native Developer",
-    icon: mobile,
-  },
-  {
-    title: "Backend Developer",
-    icon: backend,
-  },
-  {
-    title: "Content Creator",
-    icon: creator,
-  },
+  { title: "Security Operations", icon: backend },
+  { title: "Network Traffic Analysis", icon: web },
+  { title: "Threat Investigation", icon: creator },
+  { title: "Security Engineering", icon: mobile },
 ];
 
 const technologies: TTechnology[] = [
-  {
-    name: "HTML 5",
-    icon: html,
-  },
-  {
-    name: "CSS 3",
-    icon: css,
-  },
-  {
-    name: "JavaScript",
-    icon: javascript,
-  },
-  {
-    name: "TypeScript",
-    icon: typescript,
-  },
-  {
-    name: "React JS",
-    icon: reactjs,
-  },
-  {
-    name: "Redux Toolkit",
-    icon: redux,
-  },
-  {
-    name: "Tailwind CSS",
-    icon: tailwind,
-  },
-  {
-    name: "Node JS",
-    icon: nodejs,
-  },
-  {
-    name: "MongoDB",
-    icon: mongodb,
-  },
-  {
-    name: "Three JS",
-    icon: threejs,
-  },
-  {
-    name: "git",
-    icon: git,
-  },
-  {
-    name: "figma",
-    icon: figma,
-  },
-  {
-    name: "docker",
-    icon: docker,
-  },
+  { name: "Microsoft Sentinel", icon: backend },
+  { name: "Microsoft Defender XDR", icon: web },
+  { name: "Splunk", icon: backend },
+  { name: "Nmap", icon: git },
+  { name: "Wireshark", icon: web },
+  { name: "Burp Suite", icon: creator },
+  { name: "Kali Linux", icon: git },
+  { name: "Python", icon: backend },
+  { name: "TCP/IP & DNS", icon: web },
+  { name: "MITRE ATT&CK", icon: creator },
 ];
 
 const experiences: TExperience[] = [
   {
-    title: "React.js Developer",
-    companyName: "Starbucks",
-    icon: starbucks,
+    title: "Java Full Stack Intern",
+    companyName: "CodeTantra",
+    icon: git,
     iconBg: "#383E56",
-    date: "March 2020 - April 2021",
+    date: "Internship",
     points: [
-      "Developing and maintaining web applications using React.js and other related technologies.",
-      "Collaborating with cross-functional teams including designers, product managers, and other developers to create high-quality products.",
-      "Implementing responsive design and ensuring cross-browser compatibility.",
-      "Participating in code reviews and providing constructive feedback to other developers.",
+      "Developed full-stack web applications using Java, Spring Boot, and MySQL.",
+      "Built REST APIs supporting CRUD operations and worked on SQL query optimization.",
+      "Gained practical experience working with application development workflows and backend systems.",
     ],
   },
   {
-    title: "React Native Developer",
-    companyName: "Tesla",
-    icon: tesla,
+    title: "SOC Level 1 – Hands-on Labs",
+    companyName: "TryHackMe",
+    icon: git,
     iconBg: "#E6DEDD",
-    date: "Jan 2021 - Feb 2022",
+    date: "Practical security lab experience",
     points: [
-      "Developing and maintaining web applications using React.js and other related technologies.",
-      "Collaborating with cross-functional teams including designers, product managers, and other developers to create high-quality products.",
-      "Implementing responsive design and ensuring cross-browser compatibility.",
-      "Participating in code reviews and providing constructive feedback to other developers.",
-    ],
-  },
-  {
-    title: "Web Developer",
-    companyName: "Shopify",
-    icon: shopify,
-    iconBg: "#383E56",
-    date: "Jan 2022 - Jan 2023",
-    points: [
-      "Developing and maintaining web applications using React.js and other related technologies.",
-      "Collaborating with cross-functional teams including designers, product managers, and other developers to create high-quality products.",
-      "Implementing responsive design and ensuring cross-browser compatibility.",
-      "Participating in code reviews and providing constructive feedback to other developers.",
-    ],
-  },
-  {
-    title: "Full stack Developer",
-    companyName: "Meta",
-    icon: meta,
-    iconBg: "#E6DEDD",
-    date: "Jan 2023 - Present",
-    points: [
-      "Developing and maintaining web applications using React.js and other related technologies.",
-      "Collaborating with cross-functional teams including designers, product managers, and other developers to create high-quality products.",
-      "Implementing responsive design and ensuring cross-browser compatibility.",
-      "Participating in code reviews and providing constructive feedback to other developers.",
+      "Completed 30+ hands-on labs covering SIEM monitoring, alert triage, log analysis, and incident investigation.",
+      "Practised investigating phishing attempts, suspicious activity, and potential security threats.",
+      "Analysed indicators of compromise and mapped adversary techniques to the MITRE ATT&CK framework.",
+      "Used Wireshark to inspect network traffic and identify suspicious communication patterns.",
+      "Documented investigation findings and practised identifying evidence for escalation.",
     ],
   },
 ];
 
-const testimonials: TTestimonial[] = [
-  {
-    testimonial:
-      "I thought it was impossible to make a website as beautiful as our product, but Rick proved me wrong.",
-    name: "Sara Lee",
-    designation: "CFO",
-    company: "Acme Co",
-    image: "https://randomuser.me/api/portraits/women/4.jpg",
-  },
-  {
-    testimonial:
-      "I've never met a web developer who truly cares about their clients' success like Rick does.",
-    name: "Chris Brown",
-    designation: "COO",
-    company: "DEF Corp",
-    image: "https://randomuser.me/api/portraits/men/5.jpg",
-  },
-  {
-    testimonial:
-      "After Rick optimized our website, our traffic increased by 50%. We can't thank them enough!",
-    name: "Lisa Wang",
-    designation: "CTO",
-    company: "456 Enterprises",
-    image: "https://randomuser.me/api/portraits/women/6.jpg",
-  },
-];
+const testimonials: TTestimonial[] = [];
 
 const projects: TProject[] = [
   {
-    name: "Car Rent",
+    name: "NetForensix",
     description:
-      "Web-based platform that allows users to search, book, and manage car rentals from various providers, providing a convenient and efficient solution for transportation needs.",
+      "A network forensics and SOC investigation platform for authorized PCAP/PCAPNG evidence. Includes Scapy-based packet summaries, explainable detections, alert-to-incident workflows, analyst notes, timelines, and JSON evidence reports.",
     tags: [
-      {
-        name: "react",
-        color: "blue-text-gradient",
-      },
-      {
-        name: "mongodb",
-        color: "green-text-gradient",
-      },
-      {
-        name: "tailwind",
-        color: "pink-text-gradient",
-      },
+      { name: "Network Forensics", color: "blue-text-gradient" },
+      { name: "Scapy", color: "green-text-gradient" },
+      { name: "FastAPI", color: "pink-text-gradient" },
+      { name: "Supabase", color: "blue-text-gradient" },
     ],
-    image: carrent,
-    sourceCodeLink: "https://github.com/",
+    image: backend,
+    sourceCodeLink: "https://github.com/uday0103/NetForensix",
   },
   {
-    name: "Job IT",
+    name: "Privacy Protection & Intrusion Avoidance",
     description:
-      "Web application that enables users to search for job openings, view estimated salary ranges for positions, and locate available jobs based on their current location.",
+      "A cloudlet-based medical data exchange project focused on protecting sensitive information through NTRU encryption and an intrusion detection system for identifying potential unauthorized access.",
     tags: [
-      {
-        name: "react",
-        color: "blue-text-gradient",
-      },
-      {
-        name: "restapi",
-        color: "green-text-gradient",
-      },
-      {
-        name: "scss",
-        color: "pink-text-gradient",
-      },
+      { name: "NTRU Encryption", color: "blue-text-gradient" },
+      { name: "IDS", color: "green-text-gradient" },
+      { name: "Data Security", color: "pink-text-gradient" },
     ],
-    image: jobit,
-    sourceCodeLink: "https://github.com/",
+    image: web,
+    sourceCodeLink:
+      "https://github.com/uday0103/Privacy-Protection-and-Intrusion-Avoidance",
   },
   {
-    name: "Trip Guide",
+    name: "Tourly – Travel Booking System",
     description:
-      "A comprehensive travel booking platform that allows users to book flights, hotels, and rental cars, and offers curated recommendations for popular destinations.",
+      "A Java full-stack travel booking application built with Spring Boot and MySQL, featuring role-based access control, booking workflows, and REST APIs for user and admin operations.",
     tags: [
-      {
-        name: "nextjs",
-        color: "blue-text-gradient",
-      },
-      {
-        name: "supabase",
-        color: "green-text-gradient",
-      },
-      {
-        name: "css",
-        color: "pink-text-gradient",
-      },
+      { name: "Java", color: "blue-text-gradient" },
+      { name: "Spring Boot", color: "green-text-gradient" },
+      { name: "MySQL", color: "pink-text-gradient" },
     ],
-    image: tripguide,
-    sourceCodeLink: "https://github.com/",
+    image: mobile,
+    sourceCodeLink: "https://github.com/uday0103/Tourly-Java-Full-Stack",
   },
 ];
 
