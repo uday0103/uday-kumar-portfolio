@@ -62,8 +62,8 @@ export const config: TConfig = {
       content: `I'm a 2026 Computer Science and Engineering graduate focused on cybersecurity and security operations. I have hands-on lab experience in SIEM monitoring, alert triage, log analysis, network traffic investigation, and incident investigation. I have worked with Microsoft Sentinel, Microsoft Defender XDR, Splunk, Nmap, and Wireshark, and I enjoy building practical security tools that help analysts investigate network activity and potential threats.`,
     },
     experience: {
-      p: "Practical learning and industry experience",
-      h2: "Experience.",
+      p: "Industry internship and hands-on security practice",
+      h2: "Experience & Labs.",
     },
     feedbacks: {
       p: "Credentials",
