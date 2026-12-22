@@ -18,19 +18,19 @@ const ProjectCard: React.FC<{ index: number } & TProject> = ({
   sourceCodeLink,
 }) => (
   <motion.div
-    variants={fadeIn("up", "spring", index * 0.2, 0.65)}
-    className="h-full w-full"
+    variants={fadeIn("up", "spring", index * 0.15, 0.65)}
+    className="h-full min-w-0 w-full"
   >
     <Tilt
       glareEnable
       tiltEnable
-      tiltMaxAngleX={12}
-      tiltMaxAngleY={12}
+      tiltMaxAngleX={8}
+      tiltMaxAngleY={8}
       glareColor="#aaa6c3"
-      className="h-full"
+      className="h-full w-full"
     >
-      <article className="bg-tertiary flex h-full min-h-[560px] flex-col overflow-hidden rounded-2xl border border-white/10 p-4 shadow-card transition-colors duration-300 hover:border-[#915eff]/60">
-        <div className="h-[190px] w-full shrink-0 overflow-hidden rounded-xl border border-white/10 bg-[#0b1024]">
+      <article className="bg-tertiary flex h-full min-h-[500px] flex-col overflow-hidden rounded-2xl border border-white/10 p-3 shadow-card transition-colors duration-300 hover:border-[#915eff]/60 sm:min-h-[520px] sm:p-4">
+        <div className="aspect-[16/9] w-full shrink-0 overflow-hidden rounded-xl border border-white/10 bg-[#0b1024]">
           <img
             src={image}
             alt={`${name} project illustration`}
@@ -38,18 +38,18 @@ const ProjectCard: React.FC<{ index: number } & TProject> = ({
             className="h-full w-full object-cover transition-transform duration-500 hover:scale-105"
           />
         </div>
-        <div className="flex flex-1 flex-col pt-5">
-          <h3 className="min-h-[58px] text-[21px] font-bold leading-snug text-white">
+        <div className="flex min-w-0 flex-1 flex-col pt-4 sm:pt-5">
+          <h3 className="break-words text-xl font-bold leading-snug text-white sm:min-h-[3.5rem] sm:text-[21px]">
             {name}
           </h3>
-          <p className="text-secondary mt-2 min-h-[118px] text-[14px] leading-6">
+          <p className="text-secondary mt-2 flex-1 text-sm leading-6">
             {description}
           </p>
-          <div className="mt-auto flex min-h-[68px] flex-wrap content-start gap-2 pt-3">
+          <div className="mt-5 flex flex-wrap content-start gap-2">
             {tags.map((tag) => (
               <span
                 key={tag.name}
-                className={`rounded-full border border-white/10 bg-[#15112b] px-3 py-1.5 text-[12px] ${tag.color}`}
+                className={`rounded-full border border-white/10 bg-[#15112b] px-3 py-1.5 text-xs leading-snug ${tag.color}`}
               >
                 #{tag.name}
               </span>
@@ -59,9 +59,9 @@ const ProjectCard: React.FC<{ index: number } & TProject> = ({
             href={sourceCodeLink}
             target="_blank"
             rel="noreferrer"
-            className="mt-4 flex h-11 w-full items-center justify-center gap-2 rounded-xl border border-[#915eff]/60 bg-[#915eff]/10 text-sm font-semibold text-white transition-colors hover:bg-[#915eff]/25"
+            className="mt-5 flex min-h-11 w-full items-center justify-center gap-2 rounded-xl border border-[#915eff]/60 bg-[#915eff]/10 px-3 py-2 text-center text-sm font-semibold text-white transition-colors hover:bg-[#915eff]/25"
           >
-            <img src={github} alt="" className="h-5 w-5 object-contain" />
+            <img src={github} alt="" className="h-5 w-5 shrink-0 object-contain" />
             View source on GitHub
           </a>
         </div>
@@ -75,11 +75,11 @@ const Works = () => (
     <Header useMotion={true} {...config.sections.works} />
     <motion.p
       variants={fadeIn("", "", 0.1, 1)}
-      className="text-secondary mt-3 max-w-3xl text-[17px] leading-[30px]"
+      className="text-secondary mt-3 max-w-3xl text-base leading-7 sm:text-[17px] sm:leading-[30px]"
     >
       {config.sections.works.content}
     </motion.p>
-    <div className="mt-14 grid w-full grid-cols-1 items-stretch gap-7 md:grid-cols-2 xl:grid-cols-3">
+    <div className="mt-10 grid w-full grid-cols-1 items-stretch gap-5 sm:mt-12 sm:grid-cols-2 sm:gap-6 xl:grid-cols-3">
       {projects.map((project, index) => (
         <ProjectCard key={project.name} index={index} {...project} />
       ))}
